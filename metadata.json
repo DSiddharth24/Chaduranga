@@ -1,0 +1,6 @@
+{
+  "name": "Chaturanga",
+  "description": "AI vs AI Conversational Chess powered by Gemini API with live streamed commentary and distinct agent personas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
