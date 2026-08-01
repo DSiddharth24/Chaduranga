@@ -412,6 +412,10 @@ export default function App() {
       }
     } catch (err: unknown) {
       console.error('Turn execution error:', err);
+      // Safely pause the game on unhandled network/execution errors
+      if (gameStatusRef.current === 'thinking_white' || gameStatusRef.current === 'thinking_black') {
+        setGameStatus('paused');
+      }
     } finally {
       inFlightRef.current = false;
     }
